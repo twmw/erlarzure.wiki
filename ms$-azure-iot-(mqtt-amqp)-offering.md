@@ -1,0 +1,1 @@
+[link](https://azure.microsoft.com/zh-tw/pricing/details/iot-hub/)
