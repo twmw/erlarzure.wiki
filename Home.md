@@ -1,2 +1,2 @@
 Welcome to the erlarzure wiki!
-[how ms$ offering]()
+[how ms$ offering](/ms$-azure-iot-(mqtt-amqp)-offering)
