@@ -1,3 +1,3 @@
 Welcome to the erlarzure wiki!
 <hr>
-[..](./ms$-azure-iot-(mqtt-amqp)-offering)
+[how does ms$ offering free/$50/$500](./ms$-azure-iot-(mqtt-amqp)-offering)
