@@ -1,5 +1,7 @@
 Welcome to the erlarzure wiki!
-[..][./ms$-azure-iot-(mqtt-amqp)-offering]
+<hr>
+[..](./ms$-azure-iot-(mqtt-amqp)-offering)
+<hr>
 [how ms$ offering](/twmw/erlarzure/wiki/ms$-azure-iot-(mqtt-amqp)-offering)<br>
 <!--
 [erlarzure/wiki/ms$-azure-iot-(mqtt-amqp)-offering](/erlarzure/wiki/ms$-azure-iot-(mqtt-amqp)-offering)<br>
